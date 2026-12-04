@@ -1,4 +1,4 @@
-# Hi there, I'm **Kirubel** 
+# Hi there, I'm **Kirubel**
 
 Welcome to my GitHub profile!
 
@@ -22,18 +22,22 @@ I build practical web applications and turn ideas into working projects while co
 - 🚨 **[Crime Management](https://github.com/krmad/crime-management)** — A Laravel and Blade application for managing crime-related records
 - 🎨 **[Demo Web](https://github.com/krmad/Demo-web)** — A responsive web demo using HTML, CSS, and JavaScript
 
-
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=krmad&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=krmad&show_icons=true&theme=tokyonight&cache_seconds=86400)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krmad&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krmad&layout=compact&theme=tokyonight&cache_seconds=86400)
 
 ## 🤝 Let's Connect
 
 - 💼 Open to collaboration
 - 💡 Interested in building useful and impactful web applications
-- 📫 Email: [kirafissaha@gmail.com](mailto:kirafissaha@gmail.com)
+
+<p align="center">
+  <a href="mailto:kirafissaha@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Kirubel" />
+  </a>
+</p>
 
 ---
 
