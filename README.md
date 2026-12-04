@@ -4,14 +4,6 @@ Welcome to my GitHub profile!
 
 I build practical web applications and turn ideas into working projects while continuously learning new technologies.
 
-## 🚀 Featured Projects
-
-- 💱 **[Laravel Currency Converter](https://github.com/krmad/laravel-currency-converter)** — A currency converter built with Laravel, Blade, and PHP
-- 🛒 **[E-Commerce System](https://github.com/krmad/E_commerce_System)** — A shopping platform built with JavaScript and TypeScript
-- 🏠 **[UDMP Adama Rental House](https://github.com/krmad/udmp_adama_rental_house)** — A PHP rental-house management project
-- 🚨 **[Crime Management](https://github.com/krmad/crime-management)** — A Laravel and Blade application for managing crime-related records
-- 🎨 **[Demo Web](https://github.com/krmad/Demo-web)** — A responsive web demo using HTML, CSS, and JavaScript
-
 ## 🛠️ Technologies
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -21,6 +13,15 @@ I build practical web applications and turn ideas into working projects while co
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+## 🚀 Featured Projects
+
+- 💱 **[Laravel Currency Converter](https://github.com/krmad/laravel-currency-converter)** — A currency converter built with Laravel, Blade, and PHP
+- 🛒 **[E-Commerce System](https://github.com/krmad/E_commerce_System)** — A shopping platform built with JavaScript and TypeScript
+- 🏠 **[UDMP Adama Rental House](https://github.com/krmad/udmp_adama_rental_house)** — A PHP rental-house management project
+- 🚨 **[Crime Management](https://github.com/krmad/crime-management)** — A Laravel and Blade application for managing crime-related records
+- 🎨 **[Demo Web](https://github.com/krmad/Demo-web)** — A responsive web demo using HTML, CSS, and JavaScript
+
 
 ## 📊 GitHub Stats
 
