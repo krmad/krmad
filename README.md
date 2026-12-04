@@ -16,11 +16,11 @@ I build practical web applications and turn ideas into working projects while co
 
 ## 🚀 Featured Projects
 
-- 💱 **[Laravel Currency Converter](https://github.com/krmad/laravel-currency-converter)** — A currency converter built with Laravel, Blade, and PHP
-- 🛒 **[E-Commerce System](https://github.com/krmad/E_commerce_System)** — A shopping platform built with JavaScript and TypeScript
-- 🏠 **[UDMP Adama Rental House](https://github.com/krmad/udmp_adama_rental_house)** — A PHP rental-house management project
-- 🚨 **[Crime Management](https://github.com/krmad/crime-management)** — A Laravel and Blade application for managing crime-related records
-- 🎨 **[Demo Web](https://github.com/krmad/Demo-web)** — A responsive web demo using HTML, CSS, and JavaScript
+- ![Currency](https://img.shields.io/badge/💱-Currency%20Converter-3178C6?style=flat-square) **[Laravel Currency Converter](https://github.com/krmad/laravel-currency-converter)** — Built with Laravel, Blade, and PHP
+- ![Shopping](https://img.shields.io/badge/🛒-E--Commerce%20System-3178C6?style=flat-square) **[E-Commerce System](https://github.com/krmad/E_commerce_System)** — Built with JavaScript and TypeScript
+- ![Rental](https://img.shields.io/badge/🏠-Rental%20House-3178C6?style=flat-square) **[UDMP Adama Rental House](https://github.com/krmad/udmp_adama_rental_house)** — PHP rental-house management project
+- ![Crime](https://img.shields.io/badge/🚨-Crime%20Management-EA4335?style=flat-square) **[Crime Management](https://github.com/krmad/crime-management)** — Laravel and Blade records application
+- ![Web](https://img.shields.io/badge/🎨-Demo%20Web-1572B6?style=flat-square) **[Demo Web](https://github.com/krmad/Demo-web)** — Responsive HTML, CSS, and JavaScript demo
 
 ## 📊 GitHub Stats
 
@@ -30,15 +30,14 @@ I build practical web applications and turn ideas into working projects while co
 
 ## 🤝 Let's Connect
 
-- 💼 Open to collaboration
-- 💡 Interested in building useful and impactful web applications
-
 <p align="center">
+  ![Open to Collaboration](https://img.shields.io/badge/Collaboration-Open%20to%20Work-2EA44F?style=for-the-badge&logo=github&logoColor=white)
+  ![Web Applications](https://img.shields.io/badge/Building-Useful%20Web%20Applications-3178C6?style=for-the-badge&logo=laravel&logoColor=white)
   <a href="mailto:kirafissaha@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Kirubel" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Kirubel">
   </a>
 </p>
 
 ---
 
-⭐️ Thanks for visiting—feel free to explore my repositories and connect!
+![Thanks](https://img.shields.io/badge/Thanks%20for%20visiting!-Explore%20my%20repositories-F7DF1E?style=flat-square&labelColor=1F2937)
