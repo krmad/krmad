@@ -4,7 +4,7 @@ Welcome to my GitHub profile!
 
 I build practical web applications and turn ideas into working projects while continuously learning new technologies.
 
-## 🛠️ Technologies
+##  Technologies
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -14,7 +14,7 @@ I build practical web applications and turn ideas into working projects while co
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 - ![Currency](https://img.shields.io/badge/💱-Currency) **[Laravel Currency Converter](https://github.com/krmad/laravel-currency-converter)** — Built with Laravel, Blade, and PHP
 - ![Shopping](https://img.shields.io/badge/🛒-E--Commerce) **[E-Commerce System](https://github.com/krmad/E_commerce_System)** — Built with JavaScript and TypeScript
@@ -22,7 +22,7 @@ I build practical web applications and turn ideas into working projects while co
 - ![Crime](https://img.shields.io/badge/🚨-Crime) **[Crime Management](https://github.com/krmad/crime-management)** — Laravel and Blade records application
 - ![Web](https://img.shields.io/badge/🎨-Demo) **[Demo Web](https://github.com/krmad/Demo-web)** — Responsive HTML, CSS, and JavaScript demo
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 <p align="center">
 
