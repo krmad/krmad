@@ -33,7 +33,7 @@ I build practical web applications and turn ideas into working projects while co
 
 - 💼 Open to collaboration
 - 💡 Interested in building useful and impactful web applications
-- 📫 Social and contact links coming soon
+- 📫 Email: [kirafissaha@gmail.com](mailto:kirafissaha@gmail.com)
 
 ---
 
