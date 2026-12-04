@@ -1,4 +1,4 @@
-# Hi there, I'm **Kirubel** 👋
+# Hi there, I'm **Kirubel** 
 
 Welcome to my GitHub profile!
 
