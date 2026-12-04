@@ -24,9 +24,9 @@ I build practical web applications and turn ideas into working projects while co
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=krmad&show_icons=true&theme=tokyonight&cache_seconds=86400)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=krmad&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=krmad&layout=compact&theme=tokyonight&cache_seconds=86400)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=krmad&layout=compact&theme=tokyonight)
 
 ## 🤝 Let's Connect
 
